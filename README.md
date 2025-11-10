@@ -75,21 +75,18 @@ This is a **modular monolithic** application organized into the following compon
 ### Setup Instructions
 
 ```bash
-# 1. Clone the repository
-git clone https://github.com/ammarlodhi255/Chest-xray-report-generation-app-using-VLM-and-LLM.git
-cd Chest-xray-report-generation-app-using-VLM-and-LLM
 
-# 2. Create virtual environment
+# 1. Create virtual environment
 python -m venv venv
 source venv/bin/activate  # or venv\Scripts\activate on Windows
 
-# 3. Install dependencies
+# 2. Install dependencies
 pip install -r requirements.txt
 
-# 4. (Optional) Load HF Token for private LLaMA access
+# 3. (Optional) Load HF Token for private LLaMA access
 export HF_TOKEN=your_token_here
 
-# 5. Running the App
+# 4. Running the App
 python app.py
 
 Then visit: http://127.0.0.1:5000
